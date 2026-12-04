@@ -1,6 +1,6 @@
 cabal-version: 3.0
 name: hasql-implicits
-version: 0.2.0.4
+version: 0.2.0.5
 synopsis:
   Implicit definitions for Hasql, such as default codecs for standard types
 
@@ -46,7 +46,7 @@ library
     base >=4.12 && <5,
     bytestring >=0.10 && <1,
     containers >=0.6 && <1,
-    hasql >=1.8 && <1.11 || >=2.0 && <2.2,
+    hasql >=1.8 && <1.11 || >=2.0 && <2.3,
     iproute >=1.7 && <1.9,
     scientific >=0.2 && <1,
     text >=1 && <3,
